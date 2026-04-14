@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExamHub</title>
+<style>
+body{margin:0;font-family:sans-serif;background:#0f172a;color:white}
+header{text-align:center;padding:20px;background:#1e3a8a}
+nav{text-align:center;background:#1e293b;padding:10px}
+nav a{color:white;margin:5px;text-decoration:none}
+input{padding:8px;width:80%;margin:10px auto;display:block;border-radius:5px;border:none}
+.container{padding:15px}
+.card{background:#1e293b;margin:10px 0;padding:15px;border-radius:10px}
+.paper{display:flex;justify-content:space-between;margin-top:8px}
+a.btn{background:#22c55e;color:white;padding:5px 10px;border-radius:5px;text-decoration:none}
+</style>
+
+<script>
+function search(){
+let q=document.getElementById("search").value.toLowerCase();
+document.querySelectorAll(".card").forEach(c=>{
+c.style.display=c.innerText.toLowerCase().includes(q)?"block":"none";
+});
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>📚 ExamHub</h1>
+<p>Find your past questions fast 🔍</p>
+</header>
+
+<nav>
+<a href="#maths">Maths</a>
+<a href="#physics">Physics</a>
+<a href="#chem">Chemistry</a>
+</nav>
+
+<input id="search" onkeyup="search()" placeholder="Search subject or year...">
+
+<div class="container">
+
+<div class="card" id="maths">
+<h3>📐 Maths</h3>
+<div class="paper">
+<span>A-Level 2025 Paper 2</span>
+<a class="btn" href="A-LEVEL-2025-Pure-mathematics-with-statistics-2.pdf">Download</a>
+</div>
+</div>
+
+<div class="card" id="physics">
+<h3>⚡ Physics</h3>
+<div class="paper">
+<span>A-Level 2025 Paper 2</span>
+<a class="btn" href="AL-2025-PHYSICS-2.pdf">Download</a>
+</div>
+</div>
+
+<div class="card" id="chem">
+<h3>🧪 Chemistry</h3>
+<div class="paper">
+<span>A-Level 2025 Paper 2</span>
+<a class="btn" href="AL-2025-CHEMISTRY-2 (1).pdf">Download</a>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
